@@ -32,7 +32,7 @@ curl -s https://api.supabird.io/v1/me -H "X-API-Key: $SUPABIRD_API_KEY"
 
 `GET /v1/me` is the connection test. It returns the account name, `x_username`, `plan`, `handles`, `social_sets_count` and `auth.type`. Use it first to check that the key works.
 
-A SupaBird Pro plan or free trial is required: without one every call returns `402 plan_required` (or `credits_exhausted`). Tell the user to start or renew a plan in the app. Keys are made in the app; OAuth ("Connect SupaBird") exists only for apps SupaBird registers by hand, so use an API key.
+SupaBird is a paid app with a free trial; there is no free plan. Without a plan or trial every call returns `402 plan_required` (or `credits_exhausted`). Tell the user to start or renew a plan in the app. Keys are made in the app; OAuth ("Connect SupaBird") exists only for apps SupaBird registers by hand, so use an API key.
 
 ## Social sets
 

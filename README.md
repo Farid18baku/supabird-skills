@@ -22,7 +22,7 @@ Pick one skill or one agent: `npx skills add Farid18baku/supabird-skills --skill
 
 ## Setup for `supabird-api`
 
-1. You need a SupaBird account on a Pro plan or free trial (the API answers `402 plan_required` otherwise).
+1. You need a SupaBird account. SupaBird is a paid app with a free trial; there is no free plan. Without a plan or trial the API answers `402 plan_required`.
 2. In the app, open Profile → API & Apps and create an API key (it starts with `sb_live_` and is shown once).
 3. Put it in your environment, never in a file you commit: `export SUPABIRD_API_KEY=sb_live_...`
 4. Test it: `curl -s https://api.supabird.io/v1/me -H "Authorization: Bearer $SUPABIRD_API_KEY"`
