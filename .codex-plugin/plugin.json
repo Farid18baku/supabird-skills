@@ -1,0 +1,23 @@
+{
+  "name": "supabird",
+  "version": "1.0.0",
+  "description": "Save drafts, read the queue and schedule social posts through SupaBird's REST API. Drafts by default; publishes only after the user says so.",
+  "author": { "name": "SupaBird", "url": "https://supabird.io" },
+  "homepage": "https://supabird.io",
+  "repository": "https://github.com/Farid18baku/supabird-skills",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "drafts", "rest-api"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SupaBird",
+    "shortDescription": "Draft and schedule social posts from Codex",
+    "longDescription": "Uses the user's own SupaBird account (paid, with a free trial) to save drafts and schedule posts to X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages. Publishing or scheduling needs the user's yes.",
+    "developerName": "SupaBird",
+    "category": "Productivity",
+    "websiteURL": "https://supabird.io",
+    "privacyPolicyURL": "https://supabird.io/privacy",
+    "termsOfServiceURL": "https://supabird.io/terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

@@ -20,10 +20,14 @@ npx skills add Farid18baku/supabird-skills
 
 Pick one skill or one agent: `npx skills add Farid18baku/supabird-skills --skill supabird-api -a claude-code`. List without installing: `npx skills add Farid18baku/supabird-skills --list`. Works with Claude Code, Cursor, Codex, Windsurf and the other agents the [skills CLI](https://github.com/vercel-labs/skills) supports.
 
+## Codex plugin
+
+The repository is also a plugin package (`.codex-plugin/plugin.json`) with the same skill. It runs nothing on its own: the skill tells the agent which API calls to make, saves drafts by default and schedules or publishes only after you say so.
+
 ## Setup for `supabird-api`
 
 1. You need a SupaBird account. SupaBird is a paid app with a free trial; there is no free plan. Without a plan or trial the API answers `402 plan_required`.
-2. In the app, open Profile → API & Apps and create an API key (it starts with `sb_live_` and is shown once).
+2. In the app, open Profile → API and create an API key (it starts with `sb_live_` and is shown once).
 3. Put it in your environment, never in a file you commit: `export SUPABIRD_API_KEY=sb_live_...`
 4. Test it: `curl -s https://api.supabird.io/v1/me -H "Authorization: Bearer $SUPABIRD_API_KEY"`
 
@@ -36,7 +40,7 @@ The skill tells your agent to ask you before it publishes, schedules or cancels 
 - REST API docs: https://api.supabird.io/v1/docs (spec: https://api.supabird.io/v1/openapi.json)
 - MCP server and its docs: https://github.com/Farid18baku/supabird-mcp
 - Privacy: https://supabird.io/privacy · Terms: https://supabird.io/terms
-- Contact: farid@supabird.io
+- Issues: https://github.com/Farid18baku/supabird-skills/issues
 
 ## License
 

@@ -17,7 +17,7 @@ SupaBird is a social media growth agent. Its REST API works on the user's own ac
 
 1. **Never publish, schedule or unschedule without an explicit yes from the user.** Before any `POST /v1/posts`, `POST /v1/posts/{id}/schedule`, `DELETE /v1/posts/{id}`, reply to a comment or post, or slot change, show the exact text, the networks, the social set and the time, then wait for a yes. A yes covers only what you showed. Never send `post_now` unless the user asked to post right now.
 2. **Prefer drafts.** When the user has not confirmed a time, save a draft with `POST /v1/drafts` and let them schedule it. Drafts are not published.
-3. **Never ask for, print, log or commit the API key.** Read it from the `SUPABIRD_API_KEY` environment variable. If it is not set, tell the user to create a key in the SupaBird app (https://x.supabird.io) under Profile → API & Apps; the key is shown once and starts with `sb_live_`. Never put a key in a file that is committed.
+3. **Never ask for, print, log or commit the API key.** Read it from the `SUPABIRD_API_KEY` environment variable. If it is not set, tell the user to create a key in the SupaBird app (https://x.supabird.io) under Profile → API; the key is shown once and starts with `sb_live_`. Never put a key in a file that is committed.
 4. **Retries can duplicate posts.** The API has no idempotency key. After a failed or timed-out `POST /v1/posts`, check `GET /v1/posts/scheduled` before sending it again.
 5. **Do not claim what did not happen.** If a network is skipped (`cross_post.skipped`) or a post is still running, say so.
 
