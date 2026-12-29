@@ -1,0 +1,12 @@
+{
+  "name": "supabird-skills",
+  "owner": { "name": "SupaBird", "url": "https://supabird.io" },
+  "description": "SupaBird's agent skill for its REST API.",
+  "plugins": [
+    {
+      "name": "supabird",
+      "source": "./",
+      "description": "Save drafts, read the queue and schedule social posts through SupaBird's REST API."
+    }
+  ]
+}

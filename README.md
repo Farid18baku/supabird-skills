@@ -20,6 +20,13 @@ npx skills add Farid18baku/supabird-skills
 
 Pick one skill or one agent: `npx skills add Farid18baku/supabird-skills --skill supabird-api -a claude-code`. List without installing: `npx skills add Farid18baku/supabird-skills --list`. Works with Claude Code, Cursor, Codex, Windsurf and the other agents the [skills CLI](https://github.com/vercel-labs/skills) supports.
 
+## Claude Code plugin
+
+```bash
+/plugin marketplace add Farid18baku/supabird-skills
+/plugin install supabird@supabird-skills
+```
+
 ## Codex plugin
 
 The repository is also a plugin package (`.codex-plugin/plugin.json`) with the same skill. It runs nothing on its own: the skill tells the agent which API calls to make, saves drafts by default and schedules or publishes only after you say so.
